@@ -2,6 +2,11 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sdcee-2027",
   "compatibility_date": "2026-11-01",
+  // Build the React app before deploying, so the deploy works even if
+  // the Cloudflare dashboard has no separate build command configured.
+  "build": {
+    "command": "npm run build"
+  },
   "assets": {
     "directory": "./build",
     "not_found_handling": "single-page-application"
