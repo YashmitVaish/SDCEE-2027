@@ -114,6 +114,7 @@ export default function Venue() {
                   "venue-slideshow-dot" +
                   (index === activeSlide ? " venue-slideshow-dot-active" : "")
                 }
+                role="tab"
                 aria-label={"Show venue photo " + (index + 1)}
                 aria-selected={index === activeSlide}
                 onClick={() => setActiveSlide(index)}
