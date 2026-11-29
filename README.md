@@ -14,5 +14,7 @@ npm run build   # production build in ./build
 - Root directory: `/` (repo root)
 - Build command: `npm run build`
 - Build output directory: `build`
+- Deploy command: `npx wrangler deploy`
 
-SPA routing is handled by `public/_redirects`.
+Deployed as a Cloudflare Worker with static assets (`wrangler.jsonc`).
+Client-side routes fall back to `index.html` via `not_found_handling: "single-page-application"`.
