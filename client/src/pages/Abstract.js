@@ -51,7 +51,7 @@ export default function Registration() {
                   Chemical Engineering &amp; Technology (Impact Factor ≈ 2.0)
                 </a>
                 <a
-                  href="https://onlinelibrary.wiley.com/journal/15214125"
+                  href="https://www.sciencedirect.com/journal/next-nanotechnology"
                   target="_blank"
                   rel="noreferrer"
                 >
