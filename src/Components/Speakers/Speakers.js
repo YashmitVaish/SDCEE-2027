@@ -169,6 +169,13 @@ const speakers = [
     image: require("./images/saranggumfekar.jpg"),
     place: "India",
   },
+  {
+    name: "Dr. S Vasudevan",
+    position: "",
+    department: "CSIR-Central Electrochemical Research Institute, Karaikudi",
+    image: require("./images/svasudevan.jpg"),
+    place: "India",
+  },
 ];
 
 export default function Speakers() {
