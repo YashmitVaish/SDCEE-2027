@@ -57,6 +57,13 @@ export default function Registration() {
                 >
                   Next Nanotechnology (Impact Factor ≈ 3.7)
                 </a>
+                <a
+                  href="https://www.scimagojr.com/journalsearch.php?q=21578&tip=sid&clean=0"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Numerical Heat Transfer, Part A: Applications (Impact Factor ≈ 3.8)
+                </a>
               </span>
             </h5>
           </div>
