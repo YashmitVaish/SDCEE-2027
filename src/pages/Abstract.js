@@ -64,6 +64,13 @@ export default function Registration() {
                 >
                   Numerical Heat Transfer, Part A: Applications (Impact Factor ≈ 3.8)
                 </a>
+                <a
+                  href="https://www.sciencedirect.com/journal/chemical-engineering-and-processing-process-intensification"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Chemical Engineering and Processing: Process Intensification (Impact Factor ≈ 4.2)
+                </a>
               </span>
             </h5>
           </div>

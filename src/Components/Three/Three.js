@@ -111,6 +111,7 @@ export default function Three() {
             <li>Chemical Engineering &amp; Technology (Impact Factor ≈ 2.0)</li>
             <li>Next Nanotechnology (Impact Factor ≈ 3.7)</li>
             <li>Numerical Heat Transfer, Part A: Applications (Impact Factor ≈ 3.8)</li>
+            <li>Chemical Engineering and Processing: Process Intensification (Impact Factor ≈ 4.2)</li>
           </ul>
 
           <p>
