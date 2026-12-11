@@ -18,8 +18,8 @@ export default function Three() {
               <li>
                 <strong>Last Date for Abstract Submission:</strong>{" "}
                 <b>
-                  {/* <s>December 15, 2026</s>{" "} */}
-                  <mark className="new-date">December 15, 2026</mark></b>
+                  <s>December 15, 2026</s>{" "}
+                  <mark className="new-date">January 10, 2027</mark></b>
               </li>
 
               <li>
