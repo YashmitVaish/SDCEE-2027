@@ -8,43 +8,31 @@ export default function Registration() {
   const registrationFees = [
     {
       category: "Foreign Delegates",
-      earlyBird: "USD 300",
       regular: "USD 400",
       online: "USD 300",
     },
     {
       category: "Overseas Scholars of Indian Origin (with valid proof)",
-      earlyBird: "USD 200",
       regular: "USD 300",
       online: "USD 200",
     },
     {
       category: "Research Scholars/Students",
-      earlyBird: "INR 2,000",
       regular: "INR 3,000",
       online: "INR 1,500",
     },
     {
       category: "Faculty/Academicians (Indian)",
-      earlyBird: "INR 3,500",
       regular: "INR 5,000",
       online: "INR 3,000",
     },
     {
       category: "Industrial Participants",
-      earlyBird: "INR 7,000",
       regular: "INR 10,000",
       online: "INR 6,000",
     },
     {
       category: "Listener/Accompanying Person",
-      earlyBird: (
-        <>
-          INR 2,000
-          <br />
-          USD 100 (overseas)
-        </>
-      ),
       regular: (
         <>
           INR 2,000
@@ -94,7 +82,6 @@ export default function Registration() {
                 <thead>
                   <tr>
                     <th>Participant</th>
-                    <th>Early Bird</th>
                     <th>Regular</th>
                     <th>Online</th>
                   </tr>
@@ -103,7 +90,6 @@ export default function Registration() {
                   {registrationFees.map((item, index) => (
                     <tr key={index}>
                       <td>{item.category}</td>
-                      <td>{item.earlyBird}</td>
                       <td>{item.regular}</td>
                       <td>{item.online}</td>
                     </tr>

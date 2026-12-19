@@ -23,11 +23,6 @@ export default function Three() {
               </li>
 
               <li>
-                <strong>Early Bird Registration:</strong>{" "}
-                <b>December 20, 2026</b>
-              </li>
-
-              <li>
                 <strong>Full Paper Submission:</strong>{" "}
                 <b>January 15, 2027 - February 15, 2027</b>
               </li>
