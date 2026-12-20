@@ -1,55 +1,11 @@
 import React from "react";
 import Navbar from "../Components/Navbar/Navbar";
 import "../Components/Footer/Footer";
+import FeeTable from "../Components/FeeTable/FeeTable";
 import "./registration.css"; // Import your CSS file
 import banner from "../Components/Hero/banner.webp";
 
 export default function Registration() {
-  const registrationFees = [
-    {
-      category: "Foreign Delegates",
-      regular: "USD 400",
-      online: "USD 300",
-    },
-    {
-      category: "Overseas Scholars of Indian Origin (with valid proof)",
-      regular: "USD 300",
-      online: "USD 200",
-    },
-    {
-      category: "Research Scholars/Students",
-      regular: "INR 3,000",
-      online: "INR 1,500",
-    },
-    {
-      category: "Faculty/Academicians (Indian)",
-      regular: "INR 5,000",
-      online: "INR 3,000",
-    },
-    {
-      category: "Industrial Participants",
-      regular: "INR 10,000",
-      online: "INR 6,000",
-    },
-    {
-      category: "Listener/Accompanying Person",
-      regular: (
-        <>
-          INR 2,000
-          <br />
-          USD 100 (overseas)
-        </>
-      ),
-      online: (
-        <>
-          INR 1,500
-          <br />
-          USD 80 (overseas)
-        </>
-      ),
-    },
-  ];
-
   return (
     <div>
       <Navbar />
@@ -77,26 +33,7 @@ export default function Registration() {
           <div className="reg-row">
           <div className="fee-details">
             <h2>Registration Fee</h2>
-            <div className="table-scroll">
-              <table className="table-container">
-                <thead>
-                  <tr>
-                    <th>Participant</th>
-                    <th>Regular</th>
-                    <th>Online</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {registrationFees.map((item, index) => (
-                    <tr key={index}>
-                      <td>{item.category}</td>
-                      <td>{item.regular}</td>
-                      <td>{item.online}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <FeeTable />
             <div className="register-guide">
               <ul className="guide-reg">
                 <li>

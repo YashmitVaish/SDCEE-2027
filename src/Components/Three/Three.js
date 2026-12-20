@@ -1,5 +1,6 @@
 import React from "react";
 import "./Three.css";
+import FeeTable from "../FeeTable/FeeTable";
 import ip from "./inPersonSchedule.png";
 import vs from "./virtualSchedule.png";
 import ab from "./AbstractBooklet.png";
@@ -79,6 +80,24 @@ export default function Three() {
                 <button type="button">Abstract Booklet</button>
               </a>
             </div>
+          </div>
+        </div>
+
+        <div className="home-fees" id="fees">
+          <h1>Registration Fee</h1>
+
+          <hr />
+
+          <FeeTable />
+
+          <div className="brochure-row">
+            <a
+              href={`${process.env.PUBLIC_URL}/SDCEE-2027_Brochure.pdf`}
+              download
+              className="brochure-btn"
+            >
+              Download Brochure (PDF)
+            </a>
           </div>
         </div>
 

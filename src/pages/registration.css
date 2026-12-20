@@ -117,23 +117,6 @@
 .register-guide {
   margin-left: 20px;
 }
-.table-scroll {
-  width: 100%;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-}
-
-.table-container {
-  border-collapse: collapse;
-  width: 100%;
-}
-
-.table-container th,
-.table-container td {
-  border: 1px solid #000;
-  padding: 8px;
-  text-align: left;
-}
 
 /* Payment Details + QR layout */
 .payment-details-qr {

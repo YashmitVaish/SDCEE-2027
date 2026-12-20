@@ -72,6 +72,37 @@
 }
 
 /* =========================
+   REGISTRATION FEE + BROCHURE
+========================= */
+
+.home-fees {
+  margin-top: 40px;
+  scroll-margin-top: 80px;
+  font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: clamp(14px, 1.2vw, 18px);
+}
+
+.brochure-row {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.brochure-btn {
+  display: inline-block;
+  padding: 12px 32px;
+  background-color: #450808;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.brochure-btn:hover {
+  background-color: #748f1a;
+}
+
+/* =========================
    PUBLICATION OPPORTUNITIES
 ========================= */
 
