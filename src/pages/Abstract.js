@@ -71,6 +71,13 @@ export default function Registration() {
                 >
                   Chemical Engineering and Processing: Process Intensification (Impact Factor ≈ 4.2)
                 </a>
+                <a
+                  href="https://onlinelibrary.wiley.com/journal/8384"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Journal of Nano Technology (Impact factor: 3.1)
+                </a>
               </span>
             </h5>
           </div>
